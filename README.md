@@ -8,6 +8,7 @@ Collection of algorithms and data structure implementations in Python focused on
 - Bubble Sort
 - Merge Sort
 - Quick Sort
+- Insertion Sort
 
 ### Searching Algorithms
 - Linear Search
@@ -16,17 +17,19 @@ Collection of algorithms and data structure implementations in Python focused on
 ### Recursion
 - Factorial
 - Fibonacci
-- Palindrome Checker
-
+- Largest Number
+- Tower of Hanoi
+  
 ### Data Structures
 - Stack
 - Queue
 - Linked List
+- Hash Table
 
 ### Problem Solving
-- Two Sum
-- Duplicate Finder
-- Anagram Checker
+- Prime Check
+- Palindrome Check
+- String Reversal
 
 ## Goals
 - Strengthen algorithmic thinking
